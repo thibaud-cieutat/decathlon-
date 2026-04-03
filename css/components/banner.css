@@ -1,0 +1,73 @@
+.banner {
+  min-height: 80vh;
+  padding: 110px 0 130px;
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.35)),
+    url("https://pplx-res.cloudinary.com/image/upload/pplx_search_images/8c1eebd4b42b0cb60228c1259729f0dac3df84b4.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: #ffffff;
+}
+
+.logo {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  opacity: 0.9;
+}
+
+.banner h1 {
+  font-size: 52px;
+  margin: 0 0 14px;
+}
+
+.banner p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  max-width: 540px;
+  margin: 0 auto 26px;
+  opacity: 0.9;
+}
+
+.hero-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.hero-link {
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.5);
+  opacity: 0.9;
+}
+
+.hero-link:hover {
+  opacity: 1;
+  border-bottom-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .banner {
+    padding: 90px 0 110px;
+  }
+
+  .banner h1 {
+    font-size: 38px;
+  }
+
+  .banner p {
+    font-size: 14px;
+  }
+}
